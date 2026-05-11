@@ -1,0 +1,13 @@
+Faire fonctionner setup.py
+Faire de la doc
+Faire des tests
+Faire un makefile
+Faire des modules/packages
+Vérifier qu'il n'existe pas deux windows avec le même nom en cv2
+Commenter classes et méthodes
+
+Vérifier si list[Component] est utile dans le init de Window
+Point en dataclass si possible
+Est-ce possible d'affecter None à Shape dans Component
+Peut-on forcer Component à avoir une position en tout temps
+Découpler video_capturer d'avec video_debugger_window

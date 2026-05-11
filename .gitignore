@@ -1,0 +1,49 @@
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter (si jamais tu en utilises)
+.ipynb_checkpoints/
+
+# Model weights (optionnel, dépend de ton projet)
+*.pt
+*.pth
+*.onnx
+
+# Datasets (souvent trop gros pour GitHub)
+datasets/
+data/
+videos/
+images/
+
+# Outputs de tests
+runs/
+outputs/
+results/
+
+# Environnements et variables sensibles
+.env
+
+# Build / dist
+build/
+dist/
+*.egg-info/
