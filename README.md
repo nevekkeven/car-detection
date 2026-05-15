@@ -17,6 +17,7 @@ Créer l'environnement virtuel:
 
 ```powershell
 python -m venv .venv
+.venv\Scripts\activate
 ```
 
 Installer le projet en mode editable:

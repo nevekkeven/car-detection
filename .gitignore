@@ -34,6 +34,7 @@ datasets/
 data/
 videos/
 images/
+output.mp4
 
 # Outputs de tests
 runs/
